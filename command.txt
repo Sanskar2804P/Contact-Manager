@@ -1,0 +1,5 @@
+cd C:\xampp\htdocs\Contact Manager
+
+javac -cp .;jdbc/mysql-connector-j-9.0.0.jar;jdbc/rs2xml.jar MP.java
+
+java -cp .;jdbc/mysql-connector-j-9.0.0.jar;jdbc/rs2xml.jar MP
